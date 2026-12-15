@@ -1,4 +1,4 @@
-# Satvik Nayak
+# ![Satvik Nayak](assets/profile-banner.svg)
 
 **Software developer · Founder of SN Tech Solutions**
 
