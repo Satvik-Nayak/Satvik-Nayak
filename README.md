@@ -1,10 +1,10 @@
 # ![Satvik Nayak](assets/profile-banner.svg)
 
-**Software developer · Founder of SN Tech Solutions**
+**Software Developer · 2026 Engineering Graduate**
 
 I build responsive websites and software for businesses. My recent work spans a Next.js business site, a homestay booking experience, and a multipage school website redesign.
 
-[**Personal website**](https://satvik-nayak.github.io/portfolio-satviknayak/) · [**SN Tech Solutions**](https://sntechsolutions.in/) · [**LinkedIn**](https://www.linkedin.com/in/satvikankola/)
+[**Personal website**](https://satvik-nayak.github.io/portfolio-satviknayak/) · [**LinkedIn**](https://www.linkedin.com/in/satvikankola/)
 
 ## Selected projects
 
